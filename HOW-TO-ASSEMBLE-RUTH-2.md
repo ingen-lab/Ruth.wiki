@@ -1,4 +1,4 @@
-HOW TO ASSEMBLE RUTH 2, by 
+HOW TO ASSEMBLE RUTH 2, by Sundance Haiku 
 
 Download Shin’s zip file from GitHub. Unzip the file. Under the “Mesh” directory you’ll find "06_Uploads" where the *.dae files are located. You’ll be uploading these in-world.
 
