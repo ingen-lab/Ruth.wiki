@@ -1,7 +1,5 @@
 HOW TO ASSEMBLE RUTH 2, by Sundance Haiku 
 
-HOW TO ASSEMBLE RUTH 2
-
 Download Shin’s zip file from GitHub.  Unzip the file.  Under the “Mesh” directory you’ll find "06_Uploads" where the *.dae files are located. You’ll be uploading these in-world.
 
 You’ll want to print out the parts lists that you’ll find in the "04_LSL" directory.  It is essential that when you put Ruth and the HUD’s together that the parts are named correctly and go together in the correct order – otherwise the scripts won’t run.
