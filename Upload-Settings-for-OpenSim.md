@@ -9,6 +9,7 @@ The Collada upload file is made up of 8 upper-body parts plus 18 lower-body part
 * _**Medium**_ - default calculation from viewer
 * _**Low**_ - zero (0)
 * _**Lowest**_ - zero (0)
+![](https://github.com/Outworldz/Ruth/blob/master/Mesh/Avatar%20Ruth/Current%20Release/Textures/r2BODY_AlphaCut_Linkset_LOD.JPG)
 
 
 
