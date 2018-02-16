@@ -28,7 +28,7 @@ _¹ custom LOD settings for avatar attachment often referred to as the LOD Trick
 
 
 ## r2FEET_flat_toenail_linkset.dae
-The Collada file is made up of one pair of rigged flat feet and the toenail created by Sundance Haiku
+The Collada file is made up of rigged flat feet and a set of toenails created by Sundance Haiku
 
 ### Level of Detail Settings (LOD)
 * **High** - actual triangles/vertices count from the *.dae file
