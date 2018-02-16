@@ -5,10 +5,12 @@ The following are upload settings used for our OpenSim release. Although there a
 The Collada upload file is made up of 8 upper-body parts plus 18 lower-body parts and uploaded as a linkset.
 
 ### Level of Detail Settings (LOD)
-* _**High**_ - actual triangles/vertices count from the dae file
-* _**Medium**_ - default calculation from viewer
-* _**Low**_ - zero (0)
-* _**Lowest**_ - zero (0)
+* **High** - actual triangles/vertices count from the *.dae file
+* **Medium** - default calculation from viewer
+* **Low¹** - zero (0)
+* **Lowest¹** - zero (0)
+
+_¹custom LOD settings for avatar attachment often referred to as the LOD Trick. Has to do with the viewer ignoring the low and the lowest LOD for avatar attachments. I still can't find any documentation of this._
 
 ![](https://github.com/Outworldz/Ruth/blob/master/Mesh/Avatar%20Ruth/Current%20Release/Textures/r2BODY_AlphaCut_Linkset_LOD.JPG)
 
