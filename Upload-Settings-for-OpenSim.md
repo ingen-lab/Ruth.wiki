@@ -5,33 +5,44 @@ The following are upload settings used for our OpenSim release. Although there a
 The Collada upload file is made up of 8 upper-body parts plus 18 lower-body parts and uploaded as a linkset.
 
 ### Level of Detail Settings (LOD)
-* **High** - actual triangles/vertices count from the *.dae file
-* **Medium** - default viewer recommendation
-* **Low¹** - zero (0)
-* **Lowest¹** - zero (0)
+* **High** - 			Triangles: 11444 	Vertices: 8442
+* **Medium** - 			Triangles: 5563 	Vertices: 4960
+* **Low¹** - 			Triangles: 201 		Vertices: 275
+* **Lowest¹** - 		Triangles: 201 		Vertices: 273
 
-_¹ custom LOD settings for avatar attachment often referred to as the LOD Trick. Has to do with the viewer ignoring the low and the lowest LOD for avatar attachments. I still can't find any documentation of this but I have conducted several experiments that have proven this to work. It reduces the ARC of a mesh attachment._
+High LODS comes from the *.dae file's actual triangle & vertices counts.
+Medium to Lowest LODS are generated based on an error threshold or a triangle limit value either assigned by the viewer or manually entered by the user.
 
-![](https://github.com/Outworldz/Ruth/blob/master/Mesh/Avatar%20Ruth/Current%20Release/Textures/r2BODY_AlphaCut_Linkset_LOD.JPG)
+_¹ Custom LOD settings for avatar attachment often referred to as the LOD Trick. By using zero(0) Triangle Limit for the Low and the Lowest LOD, a minimum triangle & vertices counts are assigned to the mesh asset and since the viewer ignores the Low and the Lowest LOD for avatar attachments, a much lower Avatar Rendering Complexity is achieved._
+
+![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2BODY_alphacut_linkset_LOD.jpg)
 
 ### Physics Settings
-* In OpenSim, ubODE PE requires that you select a physics level of detail for your mesh. [OS Reference](http://opensimulator.org/wiki/How_To_Upload_Mesh)
-* When uploading a linkset, do not use a cube for collision shape.
-* I used the Physics LOD Medium because I usually process the linkset in-world to rename each link and arrange the link order.
+In OpenSim, ubODE PE requires that you select a physics level of detail(Step 1 - physics tab) for your mesh.
+Since Avatar attachments do not use collision shapes, you can select a low setting here. I selected the Physics LOD Low.
 
-![](https://github.com/Outworldz/Ruth/blob/master/Mesh/Avatar%20Ruth/Current%20Release/Textures/r2BODY_AlphaCut_Linkset_PHYSICS.JPG)
+**IMPORTANT:** Do not use or click the *Analyze* button (Step 2) when uploading to OpenSim. 
+
+**IMPORTANT:** When uploading a *linkset* to OpenSim, do not use a cube for collision shape.
+![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2BODY_alphacut_linkset_PHYSICS.jpg)
 
 ### Upload Option Settings
 * Select or check the Include Skin Weight checkbox.
 
-![](https://github.com/Outworldz/Ruth/blob/master/Mesh/Avatar%20Ruth/Current%20Release/Textures/r2BODY_AlphaCut_Linkset_OPTIONS.JPG)
+![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2BODY_alphacut_linkset_uOPTIONS.jpg)
 
 
-## r2FEET_flat_toenail_linkset.dae
-The Collada file is made up of rigged flat feet and a set of toenails created by Sundance Haiku
+
+***
+
+
+## r2FEET_flat_toenail_joined.dae
+One piece rigged pair of feet that uses Sundance Haiku's mesh toenails. The toenails use face 0 & 1 and the feet use face 2 to 7.
 
 ### Level of Detail Settings (LOD)
-* **High** - actual triangles/vertices count from the *.dae file
-* **Medium** - default viewer recommendation
-* **Low¹** - zero (0)
-* **Lowest¹** - zero (0)
+* **High** - 			Triangles: 6032 	Vertices: 3899
+* **Medium** - 			Triangles: 3015 	Vertices: 2048
+* **Low¹** - 			Triangles: 9 		Vertices: 11
+* **Lowest¹** - 		Triangles: 9 		Vertices: 11
+
+![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2FEET_flat_toenail_joined_LOD.jpg)
