@@ -4,9 +4,9 @@ The following are upload settings used for our OpenSim release. Although there a
 ***
 ### All mesh parts were uploaded with the following:
 * Viewer: Firestorm-Releasex64 5.0.11.53634
-* OS: 0.9.1.0 Dev
-* PE: Bulletsim
-* DB: mariaDB | FS Asset | Debian | mono 3.2
+* OpenSim: 0.9.1.0 Dev
+* Physics Engine: Bulletsim
+* Database: mariaDB | FS Asset | Debian | mono 3.2
 ***
 
 ## r2BODY_AlphaCut_linkset.dae
@@ -26,7 +26,7 @@ _¹ Custom LOD settings for avatar attachment often referred to as the LOD Trick
 ![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2BODY_alphacut_linkset_LOD.jpg)
 
 ### Physics Settings
-In OpenSim, ubODE PE requires that you select a physics level of detail(Step 1 - physics tab) for your mesh.
+In OpenSim, ubODE physics engine requires that you select a physics level of detail(Step 1 - physics tab) for your mesh.
 Since Avatar attachments do not use collision shapes, you can select a low setting here. I selected the Physics LOD Low.
 
 **IMPORTANT:** Do not use or click the *Analyze* button (Step 2) when uploading to OpenSim. 
@@ -39,10 +39,7 @@ Since Avatar attachments do not use collision shapes, you can select a low setti
 
 ![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2BODY_alphacut_linkset_uOPTIONS.jpg)
 
-
-
 ***
-
 
 ## r2FEET_flat_toenail_joined.dae
 One piece rigged pair of feet that uses Sundance Haiku's mesh toenails. The toenails use face 0 & 1 and the feet use face 2 to 7.
@@ -88,7 +85,6 @@ Select or check the **Include Skin Weight** checkbox.
 
 ![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2FEET_high_toenail_joined_uOPTIONS.jpg)
 
-
 ***
 
 ## r2FEET_flatFX_toenail_joined.dae 
@@ -111,7 +107,6 @@ Select **Low**
 Select or check the **Include Skin Weight** checkbox.
 
 ![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2FEET_flatFX_toenail_joined_uOPTIONS.jpg)
-
 
 ***
 
@@ -136,7 +131,6 @@ Select or check the **Include Skin Weight** checkbox.
 
 ![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2HAND_bento_uOPTIONS.jpg)
 
-
 ***
 
 ## r2HANDFNAILS_flat_long.dae
@@ -159,7 +153,6 @@ Select **Low**
 Select or check the **Include Skin Weight** checkbox.
 
 ![](https://github.com/Outworldz/Ruth/blob/master/Photos/wiki_upload/wiki_r2HFNAILS_flat_long_uOPTIONS.jpg)
-
 
 ***
 
