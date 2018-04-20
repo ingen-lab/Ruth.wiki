@@ -1,5 +1,7 @@
 HOW TO ASSEMBLE RUTH 2
 
+Note: there is nicely formatted PDF of this document in the following GitHub directory: Ruth/Documentation/
+
 Concept, Topology and Scripting by Shin Ingen
 UV Mapping and Weighting by Ada Radius
 Ruth Parts Illustration by Fejui Love (Alvina)
