@@ -3,11 +3,12 @@ HOW TO ASSEMBLE RUTH 2
 Note: there is nicely formatted PDF of this document in the following GitHub directory: Ruth/Documentation/
 
 Concept, Topology and Scripting by Shin Ingen
-UV Mapping and Weighting by Ada Radius
-Ruth Parts Illustration by Fejui Love (Alvina)
-Text by Sundance Haiku
 
-Note: this a PDF version of the instructions on how to assemble Ruth.  There's also an unformatted .txt version.  If you find editorial errors - or need to clarify some of the text, you can make changes on the .txt file version GitHub.  Just us know where you make the changes.  
+UV Mapping and Weighting by Ada Radius
+
+Ruth Parts Illustration by Fejui Love (Alvina)
+
+Text by Sundance Haiku
 
 
 General Information on Downloading Source Files
