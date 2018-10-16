@@ -4,7 +4,7 @@ Ruth 2.0 is a scratch-built, open-source, Opensim/Second Life compatible mesh av
 
 Google+ Community Page: [https://plus.google.com/communities/103360253120662433219](https://plus.google.com/communities/103360253120662433219)
 
-Github Repository: [https://github.com/Outworldz/Ruth](https://github.com/Outworldz/Ruth)
+Github Repository: [https://github.com/ingen-lab/Ruth/wiki](https://github.com/ingen-lab/Ruth/wiki)
 
 ## Help Needed
 
