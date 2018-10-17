@@ -13,7 +13,7 @@ Text by Sundance Haiku
 
 General Information on Downloading Source Files
 
-You'll find all of the parts of the Ruth mesh body on the Ruth 2 GitHub site (https://github.com/Outworldz/Ruth).  
+You'll find all of the parts of the Ruth mesh body on the Ruth 2 GitHub site (https://github.com/ingen-lab/Ruth).  
 
 With GitHub, you either have to download the entire project or individual files.  (There are ways to download folders, but it requires additional software).  It's easiest to download the entire project; otherwise you would have to download each of the files separately.  The following explains how to download the entire project (entire "repository" to use GitHub terms) - or, if desired, how you can download individual files.
 
@@ -45,8 +45,6 @@ RUTH BODY PROCEDURE
 3. Re-name all prims making up the body. Here's where you need the parts list.  Make sure the name for each part is the same as on the parts list.  You will also need to make an entry in "Description" to indicate whether the prim is in the upper half of the body or lower half.  Thus, you'll type in "upper" or "lower" depending on where the prim is located.
 
 Here something that will help make this part of the process go a lot easier   Fejui Love (Alvina) (https://plus.google.com/101144225088984452496) has prepared an excellent graphic showing the names, link numbers and upper and lower areas of the body.  The illustration is found below.  Thanks Fejui!
- 
-
 
 4. Upload the root prim for the body.  The root prim is a small cube which will hold the body script.  Currently it's called "r2ROOTPRIM_rigged.dae," but the name could change.  Create a new script.  Copy the "r2_body_receiver.lsl" script from the directory (Ruth >> LSLScripts >> HUD >> Ruth >> Current Release) and paste it in and save it.  
 
@@ -61,7 +59,6 @@ A Note on Copying Scripts directly from GitHub.  You can download the script fil
 8. Take the model into your inventory.
 
 9. Wear a full body alpha, attach the model and have a look.
- 
 
 
 ALPHA HUD PROCEDURE
@@ -83,8 +80,6 @@ c. Level of Detail (LOD).  Set "Medium" and "Low" LOD's the same as the "High" L
 5. Upload the HUD mesh: "OSRuth2_hud_01_alphacut.dae" found in the directory: Ruth >> Mesh >> Avatar Ruth >> Current Release >> Uploads.
 
 6. Rez it.  Using "Edit Linked," shift-select the 3 prims making up the button bar.  Turn the HUD 180 degrees.  And continue shift-selecting the 3 prims making up the button bar on the reverse side.  Shift-select the base.  You now have 7 prims selected: the two button bars and the base.  To this selection, apply the "uv_hud_02_alphacut_base.png" texture.
-
- 
 
 7. Turn the HUD 180 degrees back to its original position. Select the backdrop of the HUD mesh and apply the "uv_hud_02_alphacut_backboard.png" texture.
 
