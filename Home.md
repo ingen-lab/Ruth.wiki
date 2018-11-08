@@ -2,12 +2,12 @@
 
 Ruth 2.0 is a scratch-built, open-source, Opensim/Second Life compatible mesh avatar designed by Shin Ingen. She includes Blender (.blend) files, DAE exports, template textures, skins, and eventually will include scripts and HUD. The goal of Ruth 2.0 is to make a high quality, 100% free mesh avatar that can use accessories from other quality mesh producers.
 
-Google+ Community Page:
-[https://plus.google.com/communities/103360253120662433219](https://plus.google.com/communities/103360253120662433219)
+Github Repository: [https://github.com/ingen-lab/Ruth](https://github.com/ingen-lab/Ruth)
 
 MeWe Community Page: [https://mewe.com/group/5bbe0189a5f4e57c73569fb9](https://mewe.com/group/5bbe0189a5f4e57c73569fb9)
 
-Github Repository: [https://github.com/ingen-lab/Ruth](https://github.com/ingen-lab/Ruth)
+Google+ Community Page (Archive only, no longer active)):
+[https://plus.google.com/communities/103360253120662433219](https://plus.google.com/communities/103360253120662433219)
 
 ## Help Needed
 
